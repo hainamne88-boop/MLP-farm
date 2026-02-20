@@ -1,4 +1,4 @@
--- @hnam.script
+-- địt mẹ mày tao là Hainam Dev Hnam.script
 
 hookfunction(require(game:GetService("ReplicatedStorage").Effect.Container.Death), function()
     -- empty block
@@ -14,7 +14,7 @@ elseif game.PlaceId == 7449423635 then
     World3 = true
 end
 function MaterialMon()
-    if _G.SelectMaterial ~= "Radiactive Material" then
+    if _G.SelectMaterial ~= "Radioactive Material" then
         if _G.SelectMaterial ~= "Leather + Scrap Metal" then
             if _G.SelectMaterial ~= "Magma Ore" then
                 if _G.SelectMaterial ~= "Fish Tail" then
@@ -3664,7 +3664,7 @@ function CheckItemBPCRBPCR(v463)
         end
     end
 end
-local v466 = loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/Setting/refs/heads/main/427daa95-6994-4738-805e-c1c4c5b577c7.txt"))()
+local v466 = loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-NejiDepzai/UIRedzhub/refs/heads/main/UIRedz.lua"))():MakeWindow({
     Title = "MLP Hub",
     SubTitle = "by MLP"
     SaveFolder = "BloxFruits.lua"
@@ -3686,13 +3686,13 @@ l_UIStroke_0.Thickness = 2
 l_UIStroke_0.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 l_UIStroke_0.Parent = l_ImageButton_0
 local v471 = {
-    Color3.fromRGB(255, 0, 0),
-    Color3.fromRGB(255, 127, 0),
-    Color3.fromRGB(255, 255, 0),
-    Color3.fromRGB(0, 255, 0),
-    Color3.fromRGB(0, 255, 255),
     Color3.fromRGB(0, 0, 255),
-    Color3.fromRGB(139, 0, 255)
+    Color3.fromRGB(0, 0, 255),
+    Color3.fromRGB(0, 0, 255),
+    Color3.fromRGB(0, 0, 255),
+    Color3.fromRGB(0, 0, 255),
+    Color3.fromRGB(0, 0, 255),
+    Color3.fromRGB(0, 0, 255)
 }
 task.spawn(function()
     local v472 = 1
